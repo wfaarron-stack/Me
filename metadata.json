@@ -1,0 +1,6 @@
+{
+  "name": "Funicula",
+  "description": "Independent multidisciplinary design studio and creative portfolio showcasing identity systems, digital products, editorial photography, and spatial direction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
